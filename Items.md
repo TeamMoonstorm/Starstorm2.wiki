@@ -1,4 +1,4 @@
-This **WORK IN PROGRESS** page contains a basic list of all items and equipment added by Starstorm 2, sorted by tier, and then alphabetically. Note that most numerical values are configurable, and all items can be enabled / disabled individually.
+This **WORK IN PROGRESS** page contains a basic list of all items and equipment added by Starstorm 2, sorted by tier, and then alphabetically. Note that most numerical values are configurable.
 
 | Icon | Item | Description | Rarity |
 |:-|-|------|-|
